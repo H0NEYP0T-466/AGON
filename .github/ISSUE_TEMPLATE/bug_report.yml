@@ -1,0 +1,98 @@
+name: Bug report
+description: Report a reproducible problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search [existing issues](https://github.com/H0NEYP0T-466/AGON/issues) for the same problem.
+        For a security concern, follow the [private reporting instructions](https://github.com/H0NEYP0T-466/AGON/blob/main/SECURITY.md).
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong, and where did you see it?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Velocity
+        - Tank Arena
+        - Hide & Seek
+        - Sequence Vault
+        - Shared interface or API
+        - Installation or build
+        - Training, checkpoints or imports
+        - Documentation or presentations
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give a numbered list. For a replay, include the settings before pressing Run and the first frame where the problem appears.
+      placeholder: |
+        1. Open the game or run the command.
+        2. Select the mode, seed, difficulty, training run, model and checkpoint.
+        3. Press Run and describe what you did next.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened? Does it happen again with the same settings?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the OS, AGON version or commit, and the runtimes or viewer involved.
+      placeholder: |
+        OS and version
+        AGON commit from git rev-parse --short HEAD
+        Python, PyTorch, Node.js or npm versions
+        Browser, presentation viewer or Kaggle runtime
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Choose the impact on your work.
+      options:
+        - Blocks installation, startup or a complete run
+        - Produces incorrect results or loses work
+        - Breaks a feature with a workaround
+        - Minor display or documentation issue
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste only the relevant lines. Remove tokens, credentials and private information.
+      render: shell
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recording
+      description: Attach a screenshot or short clip if it helps. Hide sensitive information.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include any workaround, last working commit or related issue.

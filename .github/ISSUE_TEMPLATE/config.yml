@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/H0NEYP0T-466/AGON/blob/main/SECURITY.md
+    about: Read the security policy before sharing any vulnerability details.
+  - name: Setup and gameplay help
+    url: https://github.com/H0NEYP0T-466/AGON/blob/main/docs/GUIDE.md
+    about: Find startup commands, game controls, training instructions and replay settings.

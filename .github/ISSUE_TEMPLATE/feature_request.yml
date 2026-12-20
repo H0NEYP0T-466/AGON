@@ -1,0 +1,49 @@
+name: Feature request
+description: Propose an enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [open requests](https://github.com/H0NEYP0T-466/AGON/issues?q=is%3Aissue%20is%3Aopen%20label%3Aenhancement) first.
+        A concrete replay, training task or classroom demo makes a proposal easier to evaluate.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What are you trying to do? Where does the current workflow fall short?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior you want and how someone could verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What have you tried, and what limitations remain?
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+      description: Which games, models, controls or reports should change? What should stay the same?
+      placeholder: |
+        In scope
+        Out of scope
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and compatibility
+      description: Consider saved replays, existing checkpoints, benchmark comparisons, CPU use and training cost.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add a sketch, screenshot, example seed or link to a related issue.
