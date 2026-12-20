@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="docs/AGON-Project-Documentation.pdf"><b>Project report (PDF)</b></a> ·
   <a href="#watch-the-games"><b>Videos</b></a> ·
   <a href="#run-locally"><b>Setup</b></a> ·
   <a href="#test-their-memory"><b>Experiments</b></a> ·
