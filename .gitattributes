@@ -3,5 +3,7 @@ runs/** -text linguist-generated=true
 *.pt binary
 *.mp4 binary
 *.pdf binary
+*.pptx binary
+*.glb binary
 *.png binary
 *.ipynb linguist-generated=true

@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="docs/AGON-Project-Documentation.pdf"><b>Project report (PDF)</b></a> ·
+  <a href="#presentation"><b>Slides</b></a> ·
   <a href="#watch-the-games"><b>Videos</b></a> ·
   <a href="#run-locally"><b>Setup</b></a> ·
   <a href="#test-their-memory"><b>Experiments</b></a> ·
@@ -68,6 +69,18 @@ Watch eight flashes. Can you call the next pad before the agent moves?
 | Sequence Vault | [All nine agents](runs/vault-screens/Sequence-Vault.mp4) | [Inspect a decision](runs/vault-screens/inspect.png) |
 
 </details>
+
+## Presentation
+
+The 23 slides compare the models’ decisions in all four games. Slide 8 shows the Velocity car in 3D. On slide 20, watch the [RNN’s seventh press](docs/media/vault-rnn-480000.mp4?raw=true) at 14 seconds to see how one mistake locks the vault.
+
+| Download | How to present |
+|---|---|
+| [Animated PowerPoint](docs/AGON-Animated.pptx?raw=true) | Start Slide Show and click each video to play it. |
+| [LibreOffice edition](docs/AGON-Animated-LibreOffice.pptx?raw=true) | Press F5. All four game replays loop automatically. |
+| [Original PowerPoint](docs/AGON.pptx?raw=true) | Use the smaller deck with still diagrams and embedded videos. |
+
+[Animated car model (GLB)](docs/media/AGON-Racing-Car-Animated.glb?raw=true) · [360° car preview (MP4)](docs/media/AGON-Turntable.mp4?raw=true)
 
 ## Run locally
 
