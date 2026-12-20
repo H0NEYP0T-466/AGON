@@ -1,0 +1,131 @@
+"""Gymnasium-style batched Tank Arena. Compile the shared step kernel once per process."""
+
+import ctypes as ct
+import subprocess
+import tempfile
+from pathlib import Path
+
+import numpy as np
+
+VERSION = "tank-2"
+LIMIT = 180
+OBS = 35
+ACTIONS = (
+    "Wait",
+    "Forward",
+    "Reverse",
+    "Turn left",
+    "Turn right",
+    "Fire",
+    "Forward left",
+    "Forward right",
+)
+_temp = tempfile.TemporaryDirectory()
+_lib = Path(_temp.name) / "arena.so"
+subprocess.run(
+    [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-shared",
+        "-fPIC",
+        str(Path(__file__).with_name("arena.cpp")),
+        "-o",
+        str(_lib),
+    ],
+    check=True,
+)
+core = ct.CDLL(str(_lib))
+ptr = ct.c_void_p
+integer = ct.c_int
+for f, types in [
+    (core.init, [ptr, integer, ptr, ptr, integer, integer]),
+    (core.advance_world, [ptr, integer, ptr, ptr, ptr, ptr]),
+    (core.sensors, [ptr, integer, integer, ptr]),
+    (core.snapshot, [ptr, integer, ptr]),
+]:
+    f.argtypes = types
+    f.restype = None
+
+
+def vec(x, n):
+    return np.ascontiguousarray(np.broadcast_to(np.asarray(x, dtype=np.int32), (n,)))
+
+
+class Arena:
+    def __init__(self, n=1, battle=False, hard=False):
+        self.n = n
+        self.mode = -1 if battle is None else int(battle)
+        self.hard = -1 if hard is None else int(hard)
+        self.world = np.zeros((n, core.world_size()), dtype=np.uint8)
+        self.score = np.zeros(n)
+        self.script = vec(-1, n)
+        self.reset()
+
+    def reset_at(self, ids, seeds):
+        i = np.ascontiguousarray(ids, dtype=np.int32).reshape(-1)
+        if not len(i):
+            return
+        if i.min() < 0 or i.max() >= self.n:
+            raise IndexError("arena index")
+        s = vec(seeds, len(i))
+        core.init(
+            self.world.ctypes.data,
+            len(i),
+            i.ctypes.data,
+            s.ctypes.data,
+            self.mode,
+            self.hard,
+        )
+        self.score[i] = 0
+
+    def reset(self, seed=466, options=None):
+        self.reset_at(np.arange(self.n), seed)
+        return self.observe(), {}
+
+    def observe(self, side=0):
+        if side not in (0, 1):
+            raise ValueError(side)
+        obs = np.empty((self.n, OBS), dtype="f")
+        core.sensors(self.world.ctypes.data, self.n, side, obs.ctypes.data)
+        return obs
+
+    def step(self, action, other=None):
+        a = vec(action, self.n)
+        b = self.script if other is None else vec(other, self.n)
+        reward = np.empty(self.n, dtype="f")
+        outcome = np.empty(self.n, dtype=np.int32)
+        core.advance_world(
+            self.world.ctypes.data,
+            self.n,
+            a.ctypes.data,
+            b.ctypes.data,
+            reward.ctypes.data,
+            outcome.ctypes.data,
+        )
+        self.score += reward
+        return (
+            self.observe(),
+            reward,
+            outcome != 0,
+            np.zeros(self.n, bool),
+            {"outcome": outcome},
+        )
+
+    def state(self):
+        out = np.empty((self.n, 97), dtype="f")
+        core.snapshot(self.world.ctypes.data, self.n, out.ctypes.data)
+        return out
+
+    def frame(self):
+        s = self.state()[0]
+        return dict(
+            actors=s[:12].reshape(2, 6).tolist(),
+            shells=[b.tolist() for b in s[12:76].reshape(16, 4) if b[2]],
+            outcome=int(s[-2]),
+            bounces=int(s[-1]),
+        )
+
+    def walls(self):
+        return self.state()[0, 76:92].reshape(4, 4).tolist()
+

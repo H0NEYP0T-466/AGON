@@ -1,0 +1,7 @@
+left,right,n,wins,losses,draws,ticks,shots,hits,reward
+RNN,LSTM,100,85,9,6,108.99,745,9,8.185
+RNN,Transformer,100,80,15,5,108.11,743,9,8.332
+LSTM,RNN,100,11,75,14,117.64,811,2,3.905
+LSTM,Transformer,100,8,88,4,101.81,653,8,2.691
+Transformer,RNN,100,9,87,4,111.41,768,7,4.164
+Transformer,LSTM,100,77,17,6,102.97,713,82,9.592

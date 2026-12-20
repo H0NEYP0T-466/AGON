@@ -1,0 +1,28 @@
+{
+  "version": "hide-1",
+  "kind": "LSTM",
+  "seed": 471,
+  "role": "seeker",
+  "steps": 5000000,
+  "obs": 19,
+  "actions": [
+    "East",
+    "South",
+    "West",
+    "North",
+    "Turn left",
+    "Turn right",
+    "Wait"
+  ],
+  "parameters": 19128,
+  "device": "cuda",
+  "history": 8,
+  "envs": 500,
+  "horizon": 20,
+  "lr": 0.00065,
+  "minibatch": 2500,
+  "epochs": 4,
+  "clip": 0.2,
+  "gamma": 0.99,
+  "gae": 0.95
+}

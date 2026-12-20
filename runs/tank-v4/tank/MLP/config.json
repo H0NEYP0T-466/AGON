@@ -1,0 +1,32 @@
+{
+  "version": "tank-4",
+  "seed": 470,
+  "kind": "MLP",
+  "steps": 4000000,
+  "parameters": 23565,
+  "device": "cuda",
+  "actions": [
+    "Wait",
+    "Forward",
+    "Reverse",
+    "Turn left",
+    "Turn right",
+    "Fire",
+    "Forward left",
+    "Forward right",
+    "Strafe left",
+    "Strafe right",
+    "Left + fire",
+    "Right + fire"
+  ],
+  "observations": 35,
+  "history": 8,
+  "envs": 500,
+  "horizon": 20,
+  "epochs": 4,
+  "minibatch": 2500,
+  "lr": 0.00065,
+  "gamma": 0.99,
+  "gae": 0.95,
+  "clip": 0.2
+}

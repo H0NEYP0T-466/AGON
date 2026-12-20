@@ -1,0 +1,28 @@
+{
+  "version": "hide-flee-1",
+  "kind": "RNN",
+  "seed": 473,
+  "role": "hider",
+  "steps": 5000000,
+  "obs": 21,
+  "actions": [
+    "East",
+    "South",
+    "West",
+    "North",
+    "Turn left",
+    "Turn right",
+    "Wait"
+  ],
+  "parameters": 22872,
+  "device": "cuda",
+  "history": 8,
+  "envs": 500,
+  "horizon": 20,
+  "lr": 0.00065,
+  "minibatch": 2500,
+  "epochs": 4,
+  "clip": 0.2,
+  "gamma": 0.99,
+  "gae": 0.95
+}
