@@ -1,0 +1,13 @@
+[project]
+name = "agon"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch==2.14.1+cpu","matplotlib","numpy","fastapi","uvicorn","websockets"]
+[dependency-groups]
+dev = ["pytest","httpx","ruff","playwright==1.64.1"]
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

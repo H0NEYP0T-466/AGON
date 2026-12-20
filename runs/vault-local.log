@@ -1,0 +1,10 @@
+.venv/bin/python -u -c 'from vault.report import experiment; experiment("runs/vault-local",steps=200000,seed=476,resume=True)'
+RNN 100000 6.0
+RNN 200000 12.2
+LSTM 100000 6.2
+LSTM 200000 12.9
+Transformer 100000 7.3
+Transformer 200000 14.6
+MLP 100000 2.9
+MLP 200000 5.7
+runs/vault-local.zip

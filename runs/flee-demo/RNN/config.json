@@ -1,0 +1,30 @@
+{
+  "version": "hide-flee-1",
+  "kind": "RNN",
+  "seed": 474,
+  "role": "hider",
+  "steps": 100000,
+  "obs": 21,
+  "actions": [
+    "East",
+    "South",
+    "West",
+    "North",
+    "Turn left",
+    "Turn right",
+    "Wait"
+  ],
+  "parameters": 22872,
+  "device": "cpu",
+  "history": 8,
+  "practice_starts": true,
+  "initial_entropy": 0.045,
+  "envs": 500,
+  "horizon": 20,
+  "lr": 0.00065,
+  "minibatch": 2500,
+  "epochs": 4,
+  "clip": 0.2,
+  "gamma": 0.99,
+  "gae": 0.95
+}

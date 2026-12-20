@@ -1,0 +1,120 @@
+[{"stream_name":"stderr","time":8.716872025,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.71692483,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.71693176,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.716936267,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.38274921,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.382777638,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.382783082,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.3827875,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.564607515,"data":"2.11.0+cu130 cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":18.575620879,"data":"Writing agon/__init__.py\n"}
+,{"stream_name":"stdout","time":18.587815931,"data":"Writing agon/velocity.py\n"}
+,{"stream_name":"stdout","time":18.598417671,"data":"Writing agon/policy.py\n"}
+,{"stream_name":"stdout","time":18.612387968,"data":"Writing agon/train.py\n"}
+,{"stream_name":"stdout","time":18.626719629,"data":"Writing agon/experiment.py\n"}
+,{"stream_name":"stdout","time":29.756584871,"data":"RNN 0/2,000,000 val reward -5.76 laps 0.0% wall 3.7s\n"}
+,{"stream_name":"stdout","time":35.737657796,"data":"RNN 100,000/2,000,000 val reward 56.18 laps 100.0% wall 9.7s\n"}
+,{"stream_name":"stdout","time":40.175833322,"data":"RNN 200,000/2,000,000 val reward 55.24 laps 100.0% wall 14.2s\n"}
+,{"stream_name":"stdout","time":44.633134371,"data":"RNN 300,000/2,000,000 val reward 55.56 laps 100.0% wall 18.6s\n"}
+,{"stream_name":"stdout","time":48.993587859,"data":"RNN 400,000/2,000,000 val reward 55.22 laps 100.0% wall 23.0s\n"}
+,{"stream_name":"stdout","time":53.359737223,"data":"RNN 500,000/2,000,000 val reward 56.19 laps 100.0% wall 27.3s\n"}
+,{"stream_name":"stdout","time":57.67962763,"data":"RNN 600,000/2,000,000 val reward 55.94 laps 100.0% wall 31.7s\n"}
+,{"stream_name":"stdout","time":62.051127269,"data":"RNN 700,000/2,000,000 val reward 56.17 laps 100.0% wall 36.0s\n"}
+,{"stream_name":"stdout","time":66.378328173,"data":"RNN 800,000/2,000,000 val reward 56.29 laps 100.0% wall 40.4s\n"}
+,{"stream_name":"stdout","time":70.794875098,"data":"RNN 900,000/2,000,000 val reward 56.18 laps 100.0% wall 44.8s\n"}
+,{"stream_name":"stdout","time":75.174989968,"data":"RNN 1,000,000/2,000,000 val reward 56.24 laps 100.0% wall 49.2s\n"}
+,{"stream_name":"stdout","time":79.506868,"data":"RNN 1,100,000/2,000,000 val reward 56.32 laps 100.0% wall 53.5s\n"}
+,{"stream_name":"stdout","time":83.961031816,"data":"RNN 1,200,000/2,000,000 val reward 53.79 laps 96.9% wall 57.9s\n"}
+,{"stream_name":"stdout","time":88.192886815,"data":"RNN 1,300,000/2,000,000 val reward 55.90 laps 100.0% wall 62.2s\n"}
+,{"stream_name":"stdout","time":92.587658553,"data":"RNN 1,400,000/2,000,000 val reward 56.03 laps 100.0% wall 66.6s\n"}
+,{"stream_name":"stdout","time":97.006267863,"data":"RNN 1,500,000/2,000,000 val reward 54.38 laps 93.8% wall 71.0s\n"}
+,{"stream_name":"stdout","time":101.237908268,"data":"RNN 1,600,000/2,000,000 val reward 54.43 laps 96.9% wall 75.2s\n"}
+,{"stream_name":"stdout","time":105.576109221,"data":"RNN 1,700,000/2,000,000 val reward 55.23 laps 100.0% wall 79.6s\n"}
+,{"stream_name":"stdout","time":109.938002558,"data":"RNN 1,800,000/2,000,000 val reward 55.41 laps 100.0% wall 83.9s\n"}
+,{"stream_name":"stdout","time":114.321987226,"data":"RNN 1,900,000/2,000,000 val reward 53.05 laps 93.8% wall 88.3s\n"}
+,{"stream_name":"stdout","time":118.685343514,"data":"RNN 2,000,000/2,000,000 val reward 55.09 laps 100.0% wall 92.7s\n"}
+,{"stream_name":"stdout","time":118.745610546,"data":"LSTM 0/2,000,000 val reward -3.50 laps 0.0% wall 0.0s\n"}
+,{"stream_name":"stdout","time":123.212814447,"data":"LSTM 100,000/2,000,000 val reward 56.70 laps 100.0% wall 4.5s\n"}
+,{"stream_name":"stdout","time":127.538197584,"data":"LSTM 200,000/2,000,000 val reward 56.26 laps 100.0% wall 8.8s\n"}
+,{"stream_name":"stdout","time":131.847190843,"data":"LSTM 300,000/2,000,000 val reward 55.40 laps 100.0% wall 13.1s\n"}
+,{"stream_name":"stdout","time":136.212043332,"data":"LSTM 400,000/2,000,000 val reward 55.77 laps 100.0% wall 17.5s\n"}
+,{"stream_name":"stdout","time":140.528690997,"data":"LSTM 500,000/2,000,000 val reward 55.89 laps 100.0% wall 21.8s\n"}
+,{"stream_name":"stdout","time":144.818436521,"data":"LSTM 600,000/2,000,000 val reward 56.15 laps 100.0% wall 26.1s\n"}
+,{"stream_name":"stdout","time":149.170780446,"data":"LSTM 700,000/2,000,000 val reward 56.17 laps 100.0% wall 30.5s\n"}
+,{"stream_name":"stdout","time":153.461232063,"data":"LSTM 800,000/2,000,000 val reward 56.18 laps 100.0% wall 34.7s\n"}
+,{"stream_name":"stdout","time":157.792588047,"data":"LSTM 900,000/2,000,000 val reward 56.08 laps 100.0% wall 39.1s\n"}
+,{"stream_name":"stdout","time":162.269458431,"data":"LSTM 1,000,000/2,000,000 val reward 56.11 laps 100.0% wall 43.6s\n"}
+,{"stream_name":"stdout","time":166.641892047,"data":"LSTM 1,100,000/2,000,000 val reward 56.34 laps 100.0% wall 47.9s\n"}
+,{"stream_name":"stdout","time":170.993919093,"data":"LSTM 1,200,000/2,000,000 val reward 56.14 laps 100.0% wall 52.3s\n"}
+,{"stream_name":"stdout","time":175.430052775,"data":"LSTM 1,300,000/2,000,000 val reward 56.25 laps 100.0% wall 56.7s\n"}
+,{"stream_name":"stdout","time":179.845099773,"data":"LSTM 1,400,000/2,000,000 val reward 55.84 laps 100.0% wall 61.1s\n"}
+,{"stream_name":"stdout","time":184.274474112,"data":"LSTM 1,500,000/2,000,000 val reward 55.94 laps 100.0% wall 65.6s\n"}
+,{"stream_name":"stdout","time":188.592170395,"data":"LSTM 1,600,000/2,000,000 val reward 56.02 laps 100.0% wall 69.9s\n"}
+,{"stream_name":"stdout","time":193.012856753,"data":"LSTM 1,700,000/2,000,000 val reward 56.02 laps 100.0% wall 74.3s\n"}
+,{"stream_name":"stdout","time":197.43638921,"data":"LSTM 1,800,000/2,000,000 val reward 55.87 laps 100.0% wall 78.7s\n"}
+,{"stream_name":"stdout","time":201.803852658,"data":"LSTM 1,900,000/2,000,000 val reward 56.09 laps 100.0% wall 83.1s\n"}
+,{"stream_name":"stdout","time":206.147412893,"data":"LSTM 2,000,000/2,000,000 val reward 56.10 laps 100.0% wall 87.4s\n"}
+,{"stream_name":"stdout","time":206.288292653,"data":"Transformer 0/2,000,000 val reward -3.81 laps 0.0% wall 0.1s\n"}
+,{"stream_name":"stdout","time":211.449996586,"data":"Transformer 100,000/2,000,000 val reward 55.55 laps 100.0% wall 5.3s\n"}
+,{"stream_name":"stdout","time":216.556541985,"data":"Transformer 200,000/2,000,000 val reward 56.02 laps 100.0% wall 10.4s\n"}
+,{"stream_name":"stdout","time":221.602262927,"data":"Transformer 300,000/2,000,000 val reward 56.06 laps 100.0% wall 15.4s\n"}
+,{"stream_name":"stdout","time":226.78923137,"data":"Transformer 400,000/2,000,000 val reward 56.26 laps 100.0% wall 20.6s\n"}
+,{"stream_name":"stdout","time":231.877767138,"data":"Transformer 500,000/2,000,000 val reward 55.82 laps 100.0% wall 25.7s\n"}
+,{"stream_name":"stdout","time":237.035490732,"data":"Transformer 600,000/2,000,000 val reward 54.11 laps 96.9% wall 30.9s\n"}
+,{"stream_name":"stdout","time":242.07210093,"data":"Transformer 700,000/2,000,000 val reward 55.98 laps 100.0% wall 35.9s\n"}
+,{"stream_name":"stdout","time":247.350301752,"data":"Transformer 800,000/2,000,000 val reward 56.38 laps 100.0% wall 41.2s\n"}
+,{"stream_name":"stdout","time":252.561265917,"data":"Transformer 900,000/2,000,000 val reward 56.20 laps 100.0% wall 46.4s\n"}
+,{"stream_name":"stdout","time":257.593242665,"data":"Transformer 1,000,000/2,000,000 val reward 56.49 laps 100.0% wall 51.4s\n"}
+,{"stream_name":"stdout","time":262.822239204,"data":"Transformer 1,100,000/2,000,000 val reward 56.40 laps 100.0% wall 56.5s\n"}
+,{"stream_name":"stdout","time":267.721998185,"data":"Transformer 1,200,000/2,000,000 val reward 56.07 laps 100.0% wall 61.5s\n"}
+,{"stream_name":"stdout","time":272.930472838,"data":"Transformer 1,300,000/2,000,000 val reward 56.06 laps 100.0% wall 66.8s\n"}
+,{"stream_name":"stdout","time":278.004585855,"data":"Transformer 1,400,000/2,000,000 val reward 56.37 laps 100.0% wall 71.8s\n"}
+,{"stream_name":"stdout","time":283.147718991,"data":"Transformer 1,500,000/2,000,000 val reward 56.10 laps 100.0% wall 77.0s\n"}
+,{"stream_name":"stdout","time":288.160459953,"data":"Transformer 1,600,000/2,000,000 val reward 56.09 laps 100.0% wall 82.0s\n"}
+,{"stream_name":"stdout","time":293.219446887,"data":"Transformer 1,700,000/2,000,000 val reward 56.03 laps 100.0% wall 87.0s\n"}
+,{"stream_name":"stdout","time":298.279753253,"data":"Transformer 1,800,000/2,000,000 val reward 56.35 laps 100.0% wall 92.1s\n"}
+,{"stream_name":"stdout","time":303.451075169,"data":"Transformer 1,900,000/2,000,000 val reward 56.82 laps 100.0% wall 97.3s\n"}
+,{"stream_name":"stdout","time":308.450231403,"data":"Transformer 2,000,000/2,000,000 val reward 56.66 laps 100.0% wall 102.3s\n"}
+,{"stream_name":"stdout","time":308.793222914,"data":"MLP 0/2,000,000 val reward -3.69 laps 0.0% wall 0.3s\n"}
+,{"stream_name":"stdout","time":312.812118714,"data":"MLP 100,000/2,000,000 val reward 56.38 laps 100.0% wall 4.3s\n"}
+,{"stream_name":"stdout","time":316.586435664,"data":"MLP 200,000/2,000,000 val reward 56.16 laps 100.0% wall 8.1s\n"}
+,{"stream_name":"stdout","time":320.381709955,"data":"MLP 300,000/2,000,000 val reward 55.59 laps 100.0% wall 11.9s\n"}
+,{"stream_name":"stdout","time":324.258515551,"data":"MLP 400,000/2,000,000 val reward 55.65 laps 100.0% wall 15.8s\n"}
+,{"stream_name":"stdout","time":328.02889231,"data":"MLP 500,000/2,000,000 val reward 56.20 laps 100.0% wall 19.6s\n"}
+,{"stream_name":"stdout","time":331.787861506,"data":"MLP 600,000/2,000,000 val reward 56.57 laps 100.0% wall 23.3s\n"}
+,{"stream_name":"stdout","time":335.701816294,"data":"MLP 700,000/2,000,000 val reward 56.85 laps 100.0% wall 27.2s\n"}
+,{"stream_name":"stdout","time":339.520008326,"data":"MLP 800,000/2,000,000 val reward 56.48 laps 100.0% wall 31.0s\n"}
+,{"stream_name":"stdout","time":343.333743982,"data":"MLP 900,000/2,000,000 val reward 56.58 laps 100.0% wall 34.9s\n"}
+,{"stream_name":"stdout","time":347.12750758,"data":"MLP 1,000,000/2,000,000 val reward 56.48 laps 100.0% wall 38.7s\n"}
+,{"stream_name":"stdout","time":350.958304293,"data":"MLP 1,100,000/2,000,000 val reward 55.96 laps 100.0% wall 42.5s\n"}
+,{"stream_name":"stdout","time":354.763892856,"data":"MLP 1,200,000/2,000,000 val reward 56.37 laps 100.0% wall 46.3s\n"}
+,{"stream_name":"stdout","time":358.629756998,"data":"MLP 1,300,000/2,000,000 val reward 56.55 laps 100.0% wall 50.2s\n"}
+,{"stream_name":"stdout","time":362.542894061,"data":"MLP 1,400,000/2,000,000 val reward 56.38 laps 100.0% wall 54.1s\n"}
+,{"stream_name":"stdout","time":366.390019105,"data":"MLP 1,500,000/2,000,000 val reward 56.29 laps 100.0% wall 57.9s\n"}
+,{"stream_name":"stdout","time":370.251119706,"data":"MLP 1,600,000/2,000,000 val reward 56.17 laps 100.0% wall 61.8s\n"}
+,{"stream_name":"stdout","time":374.169660982,"data":"MLP 1,700,000/2,000,000 val reward 55.73 laps 100.0% wall 65.7s\n"}
+,{"stream_name":"stdout","time":377.972568676,"data":"MLP 1,800,000/2,000,000 val reward 55.44 laps 100.0% wall 69.5s\n"}
+,{"stream_name":"stdout","time":381.767209023,"data":"MLP 1,900,000/2,000,000 val reward 55.22 laps 100.0% wall 73.3s\n"}
+,{"stream_name":"stdout","time":385.641247502,"data":"MLP 2,000,000/2,000,000 val reward 55.24 laps 100.0% wall 77.2s\n"}
+,{"stream_name":"stdout","time":388.731901843,"data":"RNN held-out final [{'kind': 'RNN', 'step': 2000000, 'difficulty': 'standard', 'episodes': 100, 'parameters': 22648, 'reward': 55.135070781139, 'progress': 1.004229654624915, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 145.11, 'evaluation_seconds': 0.302033763000054}, {'kind': 'RNN', 'step': 2000000, 'difficulty': 'hard', 'episodes': 100, 'parameters': 22648, 'reward': 50.94831668704005, 'progress': 0.9470061565337337, 'lap_rate': 0.85, 'crash_rate': 0.15, 'timeout_rate': 0.0, 'lap_steps': 151.75294117647059, 'evaluation_seconds': 0.33540093599992815}]\n"}
+,{"stream_name":"stdout","time":390.581802301,"data":"LSTM held-out final [{'kind': 'LSTM', 'step': 2000000, 'difficulty': 'standard', 'episodes': 100, 'parameters': 18968, 'reward': 56.11235784675516, 'progress': 1.0048839870359223, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 147.67, 'evaluation_seconds': 0.3167275890000383}, {'kind': 'LSTM', 'step': 2000000, 'difficulty': 'hard', 'episodes': 100, 'parameters': 18968, 'reward': 46.619054974042776, 'progress': 0.8731934417639287, 'lap_rate': 0.77, 'crash_rate': 0.23, 'timeout_rate': 0.0, 'lap_steps': 154.01298701298703, 'evaluation_seconds': 0.33053891200006547}]\n"}
+,{"stream_name":"stdout","time":393.309829792,"data":"Transformer held-out final [{'kind': 'Transformer', 'step': 2000000, 'difficulty': 'standard', 'episodes': 100, 'parameters': 17640, 'reward': 56.674145189879816, 'progress': 1.0049171913828983, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 148.18, 'evaluation_seconds': 0.3920074029999796}, {'kind': 'Transformer', 'step': 2000000, 'difficulty': 'hard', 'episodes': 100, 'parameters': 17640, 'reward': 55.757973254632205, 'progress': 0.9959923990746966, 'lap_rate': 0.98, 'crash_rate': 0.02, 'timeout_rate': 0.0, 'lap_steps': 156.62244897959184, 'evaluation_seconds': 0.368672535000087}]\n"}
+,{"stream_name":"stdout","time":395.246581359,"data":"MLP held-out final [{'kind': 'MLP', 'step': 2000000, 'difficulty': 'standard', 'episodes': 100, 'parameters': 22648, 'reward': 55.240988521998695, 'progress': 1.003319063477136, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 178.64, 'evaluation_seconds': 0.24854791799998566}, {'kind': 'MLP', 'step': 2000000, 'difficulty': 'hard', 'episodes': 100, 'parameters': 22648, 'reward': 54.42453064158641, 'progress': 0.9791673911553148, 'lap_rate': 0.92, 'crash_rate': 0.08, 'timeout_rate': 0.0, 'lap_steps': 156.80434782608697, 'evaluation_seconds': 0.21337729300000774}]\n"}
+,{"stream_name":"stdout","time":402.319775205,"data":"Completed archive: /kaggle/working/AGON-Velocity.zip 10948604 bytes\n"}
+,{"stream_name":"stdout","time":402.320777262,"data":"/kaggle/working/AGON-Velocity.zip\n"}
+,{"stream_name":"stderr","time":409.389238249,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":409.389293669,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":409.565381255,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":409.565433344,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":410.406985702,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":410.547043845,"data":"[NbConvertApp] Writing 3358606 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":413.129915763,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":413.802628795,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":413.80265951,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.803041616,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.803128549,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.803496687,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.803844361,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.804376667,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":413.804848513,"data":"[NbConvertApp] Writing 485036 bytes to __results__.html\n"}
+]

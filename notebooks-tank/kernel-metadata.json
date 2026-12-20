@@ -1,0 +1,11 @@
+{
+  "id": "h0neyp0t/agon-tank-arena",
+  "title": "AGON Tank Arena",
+  "code_file": "tank.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": []
+}

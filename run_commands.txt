@@ -1,0 +1,16 @@
+Start both terminals in the AGON project folder.
+First setup only — make install && make build
+
+Terminal 1 — Backend + built frontend
+make start
+Velocity    http://127.0.0.1:8126
+Tank Arena  http://127.0.0.1:8126/#tank
+Hide & Seek http://127.0.0.1:8126/#hide
+Sequence Vault http://127.0.0.1:8126/#vault
+
+Terminal 2 — Optional frontend with live reload
+cd frontend
+npm run dev
+Open http://localhost:5173
+
+Keep Terminal 1 running. Press Ctrl+C in each terminal to stop.

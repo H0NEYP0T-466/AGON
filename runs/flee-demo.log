@@ -1,0 +1,20 @@
+RNN 0 [{'step': 0, 'delay': 2, 'escape': 0.0, 'ticks': 5.0}, {'step': 0, 'delay': 10, 'escape': 0.0, 'ticks': 12.0}]
+RNN 50000 [{'step': 50000, 'delay': 2, 'escape': 0.0, 'ticks': 32.734375}, {'step': 50000, 'delay': 10, 'escape': 0.0, 'ticks': 40.203125}]
+RNN 100000 [{'step': 100000, 'delay': 2, 'escape': 0.0, 'ticks': 32.734375}, {'step': 100000, 'delay': 10, 'escape': 0.0, 'ticks': 40.203125}]
+LSTM 0 [{'step': 0, 'delay': 2, 'escape': 0.0, 'ticks': 5.0}, {'step': 0, 'delay': 10, 'escape': 0.0, 'ticks': 12.0}]
+LSTM 50000 [{'step': 50000, 'delay': 2, 'escape': 0.0, 'ticks': 32.5625}, {'step': 50000, 'delay': 10, 'escape': 0.0, 'ticks': 39.828125}]
+LSTM 100000 [{'step': 100000, 'delay': 2, 'escape': 0.0, 'ticks': 32.5625}, {'step': 100000, 'delay': 10, 'escape': 0.0, 'ticks': 39.828125}]
+Transformer 0 [{'step': 0, 'delay': 2, 'escape': 0.0, 'ticks': 5.5}, {'step': 0, 'delay': 10, 'escape': 0.0, 'ticks': 13.109375}]
+Transformer 50000 [{'step': 50000, 'delay': 2, 'escape': 0.0, 'ticks': 32.5625}, {'step': 50000, 'delay': 10, 'escape': 0.0, 'ticks': 39.828125}]
+Transformer 100000 [{'step': 100000, 'delay': 2, 'escape': 0.0, 'ticks': 32.5625}, {'step': 100000, 'delay': 10, 'escape': 0.0, 'ticks': 39.828125}]
+MLP 0 [{'step': 0, 'delay': 2, 'escape': 0.0, 'ticks': 5.0}, {'step': 0, 'delay': 10, 'escape': 0.0, 'ticks': 12.0}]
+MLP 50000 [{'step': 50000, 'delay': 2, 'escape': 0.0, 'ticks': 32.734375}, {'step': 50000, 'delay': 10, 'escape': 0.0, 'ticks': 40.203125}]
+MLP 100000 [{'step': 100000, 'delay': 2, 'escape': 0.0, 'ticks': 32.734375}, {'step': 100000, 'delay': 10, 'escape': 0.0, 'ticks': 40.203125}]
+{'kind': 'RNN', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 42.161, 'tag_ticks': 32.85, 'returns': 109, 'reacquire_ticks': 2.541, 'mean_reward': -3.9977, 'mean_ticks': 32.85}
+{'kind': 'RNN', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 89.441, 'tag_ticks': 40.25, 'returns': 46, 'reacquire_ticks': 15.652, 'mean_reward': -4.1623, 'mean_ticks': 40.25}
+{'kind': 'LSTM', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 44.838, 'tag_ticks': 32.45, 'returns': 111, 'reacquire_ticks': 2.622, 'mean_reward': -3.8888, 'mean_ticks': 32.45}
+{'kind': 'LSTM', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 89.46, 'tag_ticks': 39.85, 'returns': 44, 'reacquire_ticks': 16.205, 'mean_reward': -4.1958, 'mean_ticks': 39.85}
+{'kind': 'Transformer', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 44.838, 'tag_ticks': 32.45, 'returns': 111, 'reacquire_ticks': 2.622, 'mean_reward': -3.8888, 'mean_ticks': 32.45}
+{'kind': 'Transformer', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 89.46, 'tag_ticks': 39.85, 'returns': 44, 'reacquire_ticks': 16.205, 'mean_reward': -4.1958, 'mean_ticks': 39.85}
+{'kind': 'MLP', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 42.161, 'tag_ticks': 32.85, 'returns': 109, 'reacquire_ticks': 2.541, 'mean_reward': -3.9977, 'mean_ticks': 32.85}
+{'kind': 'MLP', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 20, 'escapes': 0, 'hidden_pct': 89.441, 'tag_ticks': 40.25, 'returns': 46, 'reacquire_ticks': 15.652, 'mean_reward': -4.1623, 'mean_ticks': 40.25}

@@ -1,0 +1,5 @@
+kind,rounds,closed,direct_wins,close_direct_wins,enemy_moved_and_fired,moved_and_fired,dodged_and_fired,last_second_and_fired,fired_while_moving,won
+RNN,100,89,86,86,100,87,87,76,81,86
+LSTM,100,97,90,90,100,94,94,78,86,90
+Transformer,100,95,88,88,100,94,92,70,92,88
+MLP,100,96,94,94,100,95,94,77,95,94

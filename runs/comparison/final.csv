@@ -1,0 +1,17 @@
+training_seed,device,model,difficulty,finished,total
+466,T4,RNN,standard,100,100
+466,T4,RNN,hard,85,100
+466,T4,LSTM,standard,100,100
+466,T4,LSTM,hard,77,100
+466,T4,Transformer,standard,100,100
+466,T4,Transformer,hard,98,100
+466,T4,MLP,standard,100,100
+466,T4,MLP,hard,92,100
+467,CPU,RNN,standard,100,100
+467,CPU,RNN,hard,99,100
+467,CPU,LSTM,standard,100,100
+467,CPU,LSTM,hard,97,100
+467,CPU,Transformer,standard,100,100
+467,CPU,Transformer,hard,99,100
+467,CPU,MLP,standard,100,100
+467,CPU,MLP,hard,97,100

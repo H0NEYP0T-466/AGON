@@ -1,0 +1,4 @@
+kind,seed,closest,direct_win,launch_distance,closed,close_direct_win,ticks,distance,enemy_distance,fired,enemy_fired,moving_shots,dodged,last_second,won
+RNN,466,108.4,1,149.5,1,1,47,169.2,102.0,1,2,1,2,2,1
+LSTM,466,103.8,1,124.9,1,1,62,222.3,132.8,1,3,1,2,2,1
+Transformer,466,93.6,1,113.4,1,1,54,194.4,117.0,2,3,2,2,1,1

@@ -1,0 +1,17 @@
+RNN 0/100,000 val reward -5.76 laps 0.0% wall 0.8s
+RNN 50,000/100,000 val reward -3.45 laps 0.0% wall 13.4s
+RNN 100,000/100,000 val reward 31.66 laps 40.6% wall 26.1s
+LSTM 0/100,000 val reward -3.50 laps 0.0% wall 0.1s
+LSTM 50,000/100,000 val reward -15.81 laps 0.0% wall 13.6s
+LSTM 100,000/100,000 val reward 57.58 laps 100.0% wall 27.3s
+Transformer 0/100,000 val reward -3.81 laps 0.0% wall 0.1s
+Transformer 50,000/100,000 val reward 54.19 laps 100.0% wall 15.9s
+Transformer 100,000/100,000 val reward 53.35 laps 100.0% wall 27.8s
+MLP 0/100,000 val reward -3.69 laps 0.0% wall 0.5s
+MLP 50,000/100,000 val reward -1.01 laps 0.0% wall 5.3s
+MLP 100,000/100,000 val reward 56.18 laps 100.0% wall 10.2s
+RNN held-out final [{'kind': 'RNN', 'step': 100000, 'difficulty': 'standard', 'episodes': 20, 'parameters': 22648, 'reward': 29.374197687008074, 'progress': 0.6197174723576454, 'lap_rate': 0.4, 'crash_rate': 0.6, 'timeout_rate': 0.0, 'lap_steps': 166.625, 'evaluation_seconds': 0.36368792099892744}, {'kind': 'RNN', 'step': 100000, 'difficulty': 'hard', 'episodes': 20, 'parameters': 22648, 'reward': 1.8618178257574722, 'progress': 0.1376371960833261, 'lap_rate': 0.0, 'crash_rate': 1.0, 'timeout_rate': 0.0, 'lap_steps': None, 'evaluation_seconds': 0.10096399299982295}]
+LSTM held-out final [{'kind': 'LSTM', 'step': 100000, 'difficulty': 'standard', 'episodes': 20, 'parameters': 18968, 'reward': 57.50783029344575, 'progress': 1.0037636381587167, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 154.05, 'evaluation_seconds': 0.3615548170000693}, {'kind': 'LSTM', 'step': 100000, 'difficulty': 'hard', 'episodes': 20, 'parameters': 18968, 'reward': 45.38258475527, 'progress': 0.8640482589523379, 'lap_rate': 0.65, 'crash_rate': 0.35, 'timeout_rate': 0.0, 'lap_steps': 157.46153846153845, 'evaluation_seconds': 0.3352999729995645}]
+Transformer held-out final [{'kind': 'Transformer', 'step': 100000, 'difficulty': 'standard', 'episodes': 20, 'parameters': 17640, 'reward': 53.33224258565864, 'progress': 1.0049157595044471, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 160.2, 'evaluation_seconds': 0.39625265099857643}, {'kind': 'Transformer', 'step': 100000, 'difficulty': 'hard', 'episodes': 20, 'parameters': 17640, 'reward': 50.85820966371834, 'progress': 0.9613747075731691, 'lap_rate': 0.9, 'crash_rate': 0.1, 'timeout_rate': 0.0, 'lap_steps': 158.72222222222223, 'evaluation_seconds': 0.44067342599919357}]
+MLP held-out final [{'kind': 'MLP', 'step': 100000, 'difficulty': 'standard', 'episodes': 20, 'parameters': 22648, 'reward': 56.087157913332, 'progress': 1.003941408872571, 'lap_rate': 1.0, 'crash_rate': 0.0, 'timeout_rate': 0.0, 'lap_steps': 157.3, 'evaluation_seconds': 0.2290694330004044}, {'kind': 'MLP', 'step': 100000, 'difficulty': 'hard', 'episodes': 20, 'parameters': 22648, 'reward': 48.275323438597766, 'progress': 0.901343502149017, 'lap_rate': 0.75, 'crash_rate': 0.25, 'timeout_rate': 0.0, 'lap_steps': 158.46666666666667, 'evaluation_seconds': 0.20612063699991268}]
+Completed archive: runs/demo.zip 4037500 bytes

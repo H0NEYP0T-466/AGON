@@ -1,0 +1,7 @@
+left,right,n,wins,losses,draws,ticks,shots,hits,direct_wins,close_wins,closest,reward
+RNN,LSTM,100,45,21,34,128.53,254,46,39,39,50.22,10.101
+RNN,Transformer,100,73,12,15,81.46,108,71,68,68,23.44,14.867
+LSTM,RNN,100,15,61,24,112.9,46,3,1,1,49.93,4.074
+LSTM,Transformer,100,40,8,52,125.72,47,38,37,37,22.63,8.742
+Transformer,RNN,100,22,62,16,84.47,81,18,16,16,23.46,5.931
+Transformer,LSTM,100,7,45,48,115.02,16,4,4,4,22.29,4.965

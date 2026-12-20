@@ -1,0 +1,11 @@
+{
+  "id": "h0neyp0t/agon-velocity-ppo",
+  "title": "AGON Velocity PPO",
+  "code_file": "velocity.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": []
+}

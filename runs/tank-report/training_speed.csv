@@ -1,0 +1,5 @@
+model,parameters,seconds,steps_per_second
+RNN,24160,97.45,41046
+LSTM,21536,93.73,42677
+Transformer,20096,130.36,30685
+MLP,23888,76.4,52356

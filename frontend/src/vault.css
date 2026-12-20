@@ -1,0 +1,219 @@
+.vault-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+.vault .intro {
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0;
+}
+.vault .intro form {
+  flex-wrap: wrap;
+}
+.vault-tile,
+.vault-stage {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  min-width: 0;
+  gap: 0;
+  padding: 4px 2%;
+  border: 1px solid #2a3946;
+  border-radius: 11px;
+  background:
+    radial-gradient(ellipse at 33% 50%, #25394966, transparent 68%),
+    radial-gradient(#35495966 0.8px, transparent 1px) 0 0/13px 13px,
+    #121a21;
+}
+.vault-tile {
+  width: 100%;
+  height: 100%;
+  text-align: left;
+}
+.vault-tile:hover {
+  border-color: var(--lime);
+}
+.vault-dial {
+  height: 100%;
+  width: 62%;
+  min-width: 0;
+  overflow: visible;
+}
+.vault-stage {
+  min-height: 450px;
+}
+.vault-stage .vault-dial {
+  max-height: 58vh;
+  max-width: 580px;
+}
+.vault-stage .vault-readout {
+  font-size: 16px;
+}
+.vault-readout {
+  display: grid;
+  gap: 8px;
+  width: 33%;
+  font-size: 12px;
+}
+.vault-readout small {
+  font-size: inherit;
+  color: #b4c2ca;
+}
+.vault-readout b {
+  font-size: 2.2em;
+  font-weight: 650;
+}
+.vault-readout b span {
+  font-size: 0.56em;
+  color: var(--muted);
+  font-weight: 500;
+}
+.vault-meter {
+  display: flex;
+  gap: 2px;
+}
+.vault-meter i {
+  background: #334655;
+  flex: 1;
+  height: 7px;
+  border-radius: 2px;
+}
+.vault .yes {
+  color: var(--lime);
+}
+.vault .no {
+  color: #ff9380;
+}
+.vault-meter i.yes,
+.vault-meter i.no {
+  background: currentColor;
+}
+.vault-presses,
+.vault-keys {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+  margin: 14px 0;
+}
+.vault-presses span {
+  background: #202b36;
+  border: 1px solid #2d3946;
+  padding: 6px 8px;
+  border-radius: 5px;
+}
+.vault-keys button {
+  width: 48%;
+}
+.vault .prob {
+  grid-template-columns: 102px 1fr 49px;
+}
+.vault footer time {
+  font-size: 13px;
+  min-width: 95px;
+}
+.vault-start {
+  color: #101411;
+  background: var(--lime);
+}
+.vault-start:hover {
+  background: #e2ffa4;
+}
+.vault-scroll {
+  overflow-x: auto;
+}
+.vault-heat td {
+  border: 2px solid #151b21;
+  font-size: 13px;
+}
+.vault .research img {
+  display: block;
+  max-width: 100%;
+  width: 850px;
+  margin: 16px auto;
+  border-radius: 9px;
+}
+@media (max-width: 1150px) {
+  .vault-readout {
+    font-size: 11px;
+    width: 40%;
+  }
+  .vault-grid .vault-dial {
+    width: 55%;
+  }
+  .vault h1 {
+    font-size: 36px;
+  }
+  .vault .intro form {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .vault-grid .vault-tile {
+    flex-direction: column;
+    padding: 4px 4px 8px;
+    gap: 5px;
+  }
+  .vault-grid .vault-dial {
+    height: 24vw;
+    width: 100%;
+  }
+  .vault-grid .vault-readout {
+    width: 96%;
+    gap: 4px;
+    text-align: center;
+    font-size: 10px;
+  }
+  .vault-grid .vault-readout b {
+    display: none;
+  }
+  .vault-grid .vault-meter {
+    gap: 1px;
+  }
+  .vault-grid .vault-meter i {
+    height: 4px;
+  }
+  .vault-grid .row select {
+    height: 24px;
+    font-size: 12px;
+  }
+  .vault-stage {
+    min-height: 220px;
+    margin-bottom: 10px;
+  }
+  .vault-stage .vault-dial {
+    height: 56vw;
+  }
+  .vault-stage .vault-readout {
+    font-size: 12px;
+  }
+  .vault .intro form select {
+    font-size: 11px;
+    max-width: 36vw;
+  }
+  .vault .intro form {
+    gap: 5px;
+  }
+  .vault footer time {
+    font-size: 10px;
+    min-width: 0;
+  }
+}
+
+@keyframes vault-flash {
+  from {
+    opacity: 0;
+  }
+  30% {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.vault-flash {
+  animation: vault-flash 165ms ease-out;
+}

@@ -1,0 +1,5 @@
+model,params,training_s,training_steps_per_second,first_validation_90_steps,median_cpu_us
+RNN,22648,435.93,4587.94,100000,330.18
+LSTM,18968,533.46,3749.08,100000,482.9
+Transformer,17640,424.2,4714.76,100000,1497.55
+MLP,22648,186.18,10742.19,100000,339.81

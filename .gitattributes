@@ -1,0 +1,7 @@
+# Keep exported training data byte-identical to the experiment manifests.
+runs/** -text linguist-generated=true
+*.pt binary
+*.mp4 binary
+*.pdf binary
+*.png binary
+*.ipynb linguist-generated=true

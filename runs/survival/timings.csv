@@ -1,0 +1,5 @@
+kind,seconds
+RNN,27.62
+LSTM,12.09
+Transformer,18.06
+MLP,9.19

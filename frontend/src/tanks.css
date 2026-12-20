@@ -1,0 +1,376 @@
+.tanks .title h1 {
+  white-space: nowrap;
+}
+.tank-tile {
+  padding: 0;
+  min-width: 0;
+  height: 100%;
+  gap: 0;
+  justify-content: space-evenly;
+  overflow: hidden;
+  background: #151b21;
+  border: 1px solid #2a363f;
+  border-radius: 9px;
+}
+.tank-tile:hover {
+  border-color: var(--lime);
+}
+.battle-map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.5;
+  border: 1px solid #526064;
+  border-radius: 7px;
+  min-width: 0;
+}
+.tank-tile .battle-map {
+  width: 69%;
+  height: 100%;
+  border: none;
+  object-fit: contain;
+}
+.tank-score {
+  display: flex;
+  width: 29%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  padding-left: 3%;
+  position: relative;
+  justify-content: center;
+  height: 100%;
+  font-size: 13px;
+}
+.tank-score svg {
+  position: absolute;
+  right: 10px;
+  top: 9px;
+  color: #728691;
+}
+.tank-score b {
+  font-size: clamp(16px, 1.5vw, 25px);
+  letter-spacing: -0.8px;
+}
+.out0 {
+  color: #b8c8d3;
+}
+.out1 {
+  color: var(--lime);
+}
+.out2 {
+  color: #ff9178;
+}
+.out3 {
+  color: #ffce70;
+}
+.tank-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 16px;
+  align-items: center;
+  max-width: 1280px;
+  margin: auto;
+}
+.tank-detail .battle-map {
+  max-height: 69vh;
+  object-fit: contain;
+  background: #151b21;
+}
+.tank-detail aside {
+  align-self: stretch;
+}
+.tank-readout,
+.tank-pad {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.move-switch {
+  margin-top: 12px;
+}
+.move-switch button {
+  flex: 1;
+}
+.tank-pad button {
+  touch-action: none;
+  user-select: none;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+.tank-pad button:active {
+  background: #657f42;
+}
+.tanks aside label {
+  font-size: 13px;
+  cursor: pointer;
+}
+.tanks input {
+  accent-color: var(--lime);
+}
+.tanks img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+.table-scroll {
+  overflow: auto;
+}
+.tanks .intro form {
+  flex-wrap: wrap;
+}
+@media (max-width: 1150px) {
+  .tank-score small {
+    font-size: 10px;
+  }
+  .tanks .intro {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 0;
+  }
+}
+@media (max-width: 890px) {
+  .tank-detail {
+    grid-template-columns: 1fr;
+  }
+  .tank-score svg {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .tank-tile {
+    flex-direction: column;
+  }
+  .tank-tile .battle-map {
+    width: 100%;
+    height: auto;
+  }
+  .tank-score {
+    width: 100%;
+    height: auto;
+    padding: 6px 2px;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px;
+  }
+  .tank-score small {
+    display: none;
+  }
+  .tank-score b {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .tanks .title {
+    width: 100%;
+    gap: 8px;
+    justify-content: space-between;
+  }
+  .tanks .title h1 {
+    font-size: clamp(26px, 7.6vw, 38px);
+  }
+  .tanks .view-switch button {
+    padding: 0 7px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .tanks .intro form button {
+    padding: 0 7px;
+  }
+  .tanks .intro form select {
+    max-width: 130px;
+  }
+  .tanks .intro form {
+    font-size: 12px;
+  }
+  .tanks .frame {
+    min-width: 0;
+  }
+}
+@media (max-width: 570px) {
+  .tank-detail aside {
+    padding: 14px;
+  }
+}
+@media (max-width: 370px) {
+  .tanks .view-switch svg {
+    display: none;
+  }
+  .tank-score {
+    flex-direction: column;
+  }
+  .tanks .tank-grid {
+    column-gap: 3px;
+  }
+}
+.target-controls,
+.model-switch,
+.target-controls label,
+.telemetry {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.target-controls {
+  margin-bottom: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.target-controls label {
+  color: #bdc9d2;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.target-controls select,
+.model-switch button {
+  height: 31px;
+  font-size: 12px;
+  padding: 0 9px;
+}
+.model-switch {
+  margin-right: auto;
+  gap: 5px;
+}
+.model-switch button i {
+  width: 7px;
+  height: 9px;
+  background: currentColor;
+  transform: skew(-12deg);
+}
+.model-switch button[aria-pressed="true"] {
+  background: #2b363b;
+  border-color: #657578;
+}
+.model-switch span {
+  color: var(--muted);
+}
+.focus-stage {
+  min-width: 0;
+}
+.telemetry {
+  margin: 12px 0 0;
+  border: 1px solid var(--edge);
+  background: #141a20;
+  border-radius: 9px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 13px 0;
+  gap: 0;
+}
+.telemetry div {
+  padding: 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+  border-right: 1px solid var(--edge);
+}
+.telemetry div:last-child {
+  border: 0;
+}
+.telemetry small {
+  margin-bottom: 6px;
+}
+.telemetry span {
+  font-size: 11px;
+  color: var(--muted);
+}
+.lead-key {
+  color: var(--lime);
+  font-size: 16px;
+}
+.tank-score .target-range {
+  color: #d2e4ec;
+}
+.tank-detail .battle-map {
+  max-height: 57vh;
+}
+.tank-detail aside {
+  padding: 15px 18px;
+}
+.tank-detail h2 {
+  margin: 6px 0;
+}
+.tank-detail h3 {
+  margin: 10px 0;
+}
+.tank-detail .prob {
+  margin: 5px 0;
+}
+.tank-grid {
+  grid-template-rows: 26px repeat(
+      3,
+      clamp(144px, calc((100dvh - 359px) / 3), 285px)
+    );
+}
+@media (max-width: 1000px) {
+  .model-switch span {
+    display: none;
+  }
+  .tank-score {
+    gap: 4px;
+  }
+  .target-controls {
+    justify-content: space-between;
+  }
+}
+@media (max-width: 760px) {
+  .tank-grid {
+    grid-template-rows: 25px repeat(3, 24px auto);
+  }
+  .model-switch {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .model-switch button {
+    padding: 0 6px;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .telemetry div {
+    font-size: 14px;
+    padding: 0 6px;
+  }
+  .telemetry small {
+    font-size: 10px;
+  }
+  .telemetry span {
+    display: none;
+  }
+  .target-controls select {
+    max-width: 145px;
+  }
+}
+
+.survival-controls,
+.survival-controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.survival-controls {
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 0 0 12px;
+  color: #bdc9d2;
+  font-size: 13px;
+}
+.survival-controls select {
+  height: 32px;
+  padding: 0 9px;
+}
+.survival-controls span {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 580px) {
+  .survival-controls label {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  .survival-controls span {
+    width: 100%;
+  }
+}

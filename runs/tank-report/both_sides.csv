@@ -1,0 +1,4 @@
+model,opponent,wins,draws,losses
+RNN,LSTM,106,58,36
+RNN,Transformer,135,31,34
+LSTM,Transformer,85,100,15

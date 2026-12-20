@@ -1,0 +1,9 @@
+model,difficulty,completed,total,completion_percent,interval_low,interval_high,mean_return,mean_finish_steps
+RNN,standard,100,100,100.0,96.3,100.0,56.056,145.82
+RNN,hard,99,100,99.0,94.55,99.82,55.302,152.67
+LSTM,standard,100,100,100.0,96.3,100.0,56.159,146.91
+LSTM,hard,97,100,97.0,91.55,98.97,54.818,153.71
+Transformer,standard,100,100,100.0,96.3,100.0,56.26,146.35
+Transformer,hard,99,100,99.0,94.55,99.82,56.163,154.24
+MLP,standard,100,100,100.0,96.3,100.0,56.331,148.15
+MLP,hard,97,100,97.0,91.55,98.97,54.598,153.72

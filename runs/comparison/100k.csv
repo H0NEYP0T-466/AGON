@@ -1,0 +1,17 @@
+training_seed,model,track,finished,tested,lap_410048
+466,RNN,standard,100,100,1
+466,RNN,hard,40,100,1
+466,LSTM,standard,100,100,1
+466,LSTM,hard,85,100,0
+466,Transformer,standard,100,100,1
+466,Transformer,hard,90,100,1
+466,MLP,standard,100,100,1
+466,MLP,hard,88,100,1
+467,RNN,standard,96,100,1
+467,RNN,hard,79,100,1
+467,LSTM,standard,100,100,1
+467,LSTM,hard,68,100,1
+467,Transformer,standard,100,100,1
+467,Transformer,hard,91,100,1
+467,MLP,standard,100,100,1
+467,MLP,hard,97,100,1

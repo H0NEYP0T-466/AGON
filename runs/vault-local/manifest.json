@@ -1,0 +1,101 @@
+{
+  "game": "sequence-vault-v1",
+  "seed": 476,
+  "steps": 200000,
+  "n": 100,
+  "kinds": [
+    "RNN",
+    "LSTM",
+    "Transformer",
+    "MLP"
+  ],
+  "actions": [
+    "North",
+    "East",
+    "South",
+    "West"
+  ],
+  "symbols": [
+    "Diamond",
+    "Circle",
+    "Triangle",
+    "Square"
+  ],
+  "lengths": [
+    3,
+    5,
+    8,
+    12,
+    16
+  ],
+  "delays": [
+    0,
+    2,
+    6,
+    12
+  ],
+  "modes": [
+    "memory",
+    "visible",
+    "cleared"
+  ],
+  "checkpoints": [
+    0,
+    100000,
+    200000
+  ],
+  "torch": "2.14.1+cpu",
+  "device": "cpu",
+  "hardware": "CPU",
+  "origin": "Local",
+  "test_start": 480000,
+  "validation_start": 470000,
+  "files": {
+    "delay.png": "25788263c50c9c918461e12407652f30be58619c42336256f26e7ae4e1bc0a34",
+    "learning.png": "2018aa0997653e71658e8f71f8e49f7356c218db1c1216f5f4440f98195371ba",
+    "delay.pdf": "e01098b157928bc71ab70f44cd86f91c7aaa933b32a1c3e279280f4014019b90",
+    "validation.csv": "792a021b4bf679379cdccdbacd23b29166a986766355ff3160bf75e773508056",
+    "compute.csv": "fb5742d652dbb691c2a94262f23c2182543bb8378ffe94a26e23e1950c7523db",
+    "episodes.csv": "4e4e998540a04578876f30ca036258d879944a3bf11abefb28a09a973aec6dc7",
+    "summary.csv": "a9af318fb51953acb87a2e810a97b41c52418aa456bcd658b9f6aee73b9e827a",
+    "learning.pdf": "4a898f99e27a6f76105d020cf282e585d1a6acaebb1b455d760d6f863a59bb7b",
+    "benchmark.png": "cf0e69328366c952b7dea68d60c255a8a97563ef58ed8076fb6321820e259285",
+    "benchmark.pdf": "641ea5160f12459d1428f7f091769d02e1710cafabcfee0821d99b4e8a556392",
+    "LSTM/100000.pt": "b90bd5b776e6484e292d7fa3630336bf5c99af40e378d83584e95f817e5b89a6",
+    "LSTM/training.csv": "2c0f902706d89464c7d71a79ab15729f0fb37b2b6f2f8c6e860e785c38be0bcc",
+    "LSTM/replay_100000.json": "cc9fedac422de4aa86d960c8155b844e709db355b3dae4a53205edccda2b6e36",
+    "LSTM/resume.pt": "b3b695241e19387b3f65731c21cffccd11364a314a5694463595cffed4fcd93e",
+    "LSTM/200000.pt": "53c0bf70ed5e990f4561426854928fa971491d77c5f141cfa0e665b0efa84a73",
+    "LSTM/replay_0.json": "fc25da00afc953d96eab9e43d49d7209f93c73893503c7466e628d8c2c315a89",
+    "LSTM/0.pt": "1c503c7430b60b88094b21175416d453af1c6f8e457213d320670b58d75d8d04",
+    "LSTM/replay_200000.json": "1ba1835aa2e7a281e1953a7c1a7e338da667b52e45e076b93fa3f907e9cf4da6",
+    "MLP/100000.pt": "66b16a4e02bf711509ef0c4ed61b9e93cd5eb9bf4318217cba53ddf17749e002",
+    "MLP/training.csv": "c9f687018e8eddcad75942ed3af32fe7e9f85aea6d0ad25f77e659e0c2aaac4f",
+    "MLP/replay_100000.json": "9262682cd3019eac2e3af74a7f99eccc8faa583265bdaf4987ab370d7f7432bd",
+    "MLP/resume.pt": "c9c5cf8bce0707492fcdb232841da522d5eac23e52ba7ada6446cdfbf95da16c",
+    "MLP/200000.pt": "7544809035b7e591ede145d6bc2cc0d871ec5c5a501b7fbb8966e959ac212bdb",
+    "MLP/replay_0.json": "bc9353712bf4d16d66aa0d7a812eb929dc8e3a702db1b50b17905f17d533d02f",
+    "MLP/0.pt": "99d4eae8e17152320aa32bfbd89acd9febc99b98a81b90f6ff86d92faf5ee013",
+    "MLP/replay_200000.json": "2c3199bae1393c8d254850383d710aec79264ed3e31127a223f995175f5a01c0",
+    "Transformer/100000.pt": "3ba7e5d675e73bd8172d83446a8f02501ee0d2b9fa4690930e4b9d405bc72739",
+    "Transformer/training.csv": "dcddf3fe364a3bcefc3bbdb4014718e9a6108b077e25a93438b69db9649590fb",
+    "Transformer/replay_100000.json": "11b9f0b8571d286b17d24ea0730aaa7258dc1bda724edd38223b0104b6daa906",
+    "Transformer/resume.pt": "296a1f05c6fccb61faeced44a6a62f592605de874078d72817da4d34f0b407c3",
+    "Transformer/200000.pt": "cc0656e1a044f6de5f8b50c5876c293550b6adb8eeefc0a4faae76b184f1344a",
+    "Transformer/replay_0.json": "70449f0a2e12a18994ed8ab890db9c790b9c82e04f88f03ffd09ccc745e6360f",
+    "Transformer/0.pt": "fdf35768e9be5ee73569a7524b09b0a417886b81ca26c1adfe3f961d7dde40c9",
+    "Transformer/replay_200000.json": "4cc135ce6920e409377abdd8e9076622689459d135e1769eb5ae49abc6fa7233",
+    "RNN/100000.pt": "50b0dc6e0ff9efe7b70059097923e8a8e86f63c70b4e1418bc0cd167387d7e7e",
+    "RNN/training.csv": "e9c619a5f6c87015f20552912ead183b9b7196d0f4a9496b8d067fb5a3014a0d",
+    "RNN/replay_100000.json": "187ec350a86a21f2c8d6afd35c653fd5127f23a29df420d3585a9655eb366b8d",
+    "RNN/resume.pt": "79219065d5b987da629d7903cb5584ea3f0fe4a2198c086b09ffd6c88d36bc63",
+    "RNN/200000.pt": "a23ecdfa210ee35af785257d0caa0a7ae77ae3557684d5155384f910b4f9a351",
+    "RNN/replay_0.json": "31cc65d27f5d1b56efb9520f641a45e8559030ddc5475b8b9a2ca0dc1aa3c7df",
+    "RNN/0.pt": "2e4f215cc573c5251df3e3a5f268bf419bff52c24d4c9fa6a910c1d0a786bb17",
+    "RNN/replay_200000.json": "897807348439f79a035648b182bbbcf2d87d45bee192e3d127ba33af1d2e2671",
+    "source/vault/game.py": "989fe8a64fb4c100bd8cdaf7d0cd889c9750fac7448674f67d0fcad2b48dc342",
+    "source/vault/report.py": "62f74f673e5b2de642045010d24021521ee68f80a22d4589da340a83fc7b2f29",
+    "source/vault/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/vault/learn.py": "dba1e7f9111d8c5fbac632375bc54ea4fb3ce8fa029c8c22e46da39c2d8ecb3d"
+  }
+}

@@ -1,0 +1,20 @@
+RNN 0 [{'step': 0, 'delay': 2, 'capture': 0.0, 'ticks': 96.0}, {'step': 0, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+RNN 50000 [{'step': 50000, 'delay': 2, 'capture': 0.140625, 'ticks': 85.875}, {'step': 50000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+RNN 100000 [{'step': 100000, 'delay': 2, 'capture': 0.109375, 'ticks': 88.046875}, {'step': 100000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+LSTM 0 [{'step': 0, 'delay': 2, 'capture': 0.0, 'ticks': 96.0}, {'step': 0, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+LSTM 50000 [{'step': 50000, 'delay': 2, 'capture': 0.109375, 'ticks': 88.046875}, {'step': 50000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+LSTM 100000 [{'step': 100000, 'delay': 2, 'capture': 0.109375, 'ticks': 88.046875}, {'step': 100000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+Transformer 0 [{'step': 0, 'delay': 2, 'capture': 0.0, 'ticks': 96.0}, {'step': 0, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+Transformer 50000 [{'step': 50000, 'delay': 2, 'capture': 0.140625, 'ticks': 85.875}, {'step': 50000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+Transformer 100000 [{'step': 100000, 'delay': 2, 'capture': 0.109375, 'ticks': 88.046875}, {'step': 100000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+MLP 0 [{'step': 0, 'delay': 2, 'capture': 0.0, 'ticks': 96.0}, {'step': 0, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+MLP 50000 [{'step': 50000, 'delay': 2, 'capture': 0.140625, 'ticks': 85.875}, {'step': 50000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+MLP 100000 [{'step': 100000, 'delay': 2, 'capture': 0.109375, 'ticks': 88.046875}, {'step': 100000, 'delay': 10, 'capture': 0.0, 'ticks': 96.0}]
+{'kind': 'RNN', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 2, 'tag_ticks': 22.0, 'returns': 24, 'reacquire_ticks': 6.667, 'mean_reward': -2.124, 'mean_ticks': 88.6}
+{'kind': 'RNN', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 0, 'tag_ticks': None, 'returns': 0, 'reacquire_ticks': None, 'mean_reward': -6.841, 'mean_ticks': 96.0}
+{'kind': 'LSTM', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 2, 'tag_ticks': 22.0, 'returns': 24, 'reacquire_ticks': 6.667, 'mean_reward': -2.124, 'mean_ticks': 88.6}
+{'kind': 'LSTM', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 0, 'tag_ticks': None, 'returns': 0, 'reacquire_ticks': None, 'mean_reward': -6.841, 'mean_ticks': 96.0}
+{'kind': 'Transformer', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 2, 'tag_ticks': 22.0, 'returns': 24, 'reacquire_ticks': 6.667, 'mean_reward': -2.124, 'mean_ticks': 88.6}
+{'kind': 'Transformer', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 0, 'tag_ticks': None, 'returns': 0, 'reacquire_ticks': None, 'mean_reward': -6.841, 'mean_ticks': 96.0}
+{'kind': 'MLP', 'step': 100000, 'delay': 2, 'reset': 0} {'n': 20, 'captures': 2, 'tag_ticks': 22.0, 'returns': 24, 'reacquire_ticks': 6.667, 'mean_reward': -2.124, 'mean_ticks': 88.6}
+{'kind': 'MLP', 'step': 100000, 'delay': 10, 'reset': 0} {'n': 20, 'captures': 0, 'tag_ticks': None, 'returns': 0, 'reacquire_ticks': None, 'mean_reward': -6.841, 'mean_ticks': 96.0}

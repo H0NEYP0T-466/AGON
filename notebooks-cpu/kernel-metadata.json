@@ -1,0 +1,11 @@
+{
+  "id": "h0neyp0t/agon-velocity-cpu",
+  "title": "AGON Velocity CPU",
+  "code_file": "velocity.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": []
+}

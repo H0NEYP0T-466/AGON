@@ -1,0 +1,91 @@
+[{"stream_name":"stderr","time":12.045465978,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.045501022,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.045504793,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.045507434,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.802950563,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.802977461,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.802982348,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.802986335,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.948055622,"data":"Writing agon/__init__.py\n"}
+,{"stream_name":"stdout","time":25.961673613,"data":"Writing agon/velocity.py\n"}
+,{"stream_name":"stdout","time":25.97850633,"data":"Writing agon/train.py\n"}
+,{"stream_name":"stdout","time":25.990720773,"data":"Writing agon/policy.py\n"}
+,{"stream_name":"stdout","time":26.001910764,"data":"Writing tank/__init__.py\n"}
+,{"stream_name":"stdout","time":26.014516532,"data":"Writing tank/env.py\n"}
+,{"stream_name":"stdout","time":26.029668132,"data":"Writing tank/arena.cpp\n"}
+,{"stream_name":"stdout","time":26.042654681,"data":"Writing tank/tracking.py\n"}
+,{"stream_name":"stdout","time":26.148127765,"data":"Writing tank/learn.py\n"}
+,{"stream_name":"stdout","time":26.162781619,"data":"Writing tank/report.py\n"}
+,{"stream_name":"stdout","time":26.178292176,"data":"Writing tank/survival.py\n"}
+,{"stream_name":"stdout","time":45.884445321,"data":"RNN 500000 0.00033932150108739734\n"}
+,{"stream_name":"stdout","time":47.284139588,"data":"RNN 1000000 0.0001658380642766133\n"}
+,{"stream_name":"stdout","time":48.664431352,"data":"RNN 1500000 0.0001313977554673329\n"}
+,{"stream_name":"stdout","time":50.101450786,"data":"RNN 2000000 5.878388765268028e-05\n"}
+,{"stream_name":"stdout","time":51.560203009,"data":"RNN 2500000 3.69327754015103e-05\n"}
+,{"stream_name":"stdout","time":52.993924749,"data":"RNN 3000000 2.9287131837918423e-05\n"}
+,{"stream_name":"stdout","time":54.404447541,"data":"RNN 3500000 2.04240350285545e-05\n"}
+,{"stream_name":"stdout","time":55.804325443,"data":"RNN 4000000 1.9814558982034214e-05\n"}
+,{"stream_name":"stdout","time":56.319655411,"data":"{'kind': 'RNN', 'step': 0, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 44.34, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 158.96, 'reward': -5.174}\n"}
+,{"stream_name":"stdout","time":56.591310788,"data":"{'kind': 'RNN', 'step': 0, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 31.6, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 179.12, 'reward': -5.369}\n"}
+,{"stream_name":"stdout","time":57.549747744,"data":"{'kind': 'RNN', 'step': 2000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.92, 'reward': 11.592}\n"}
+,{"stream_name":"stdout","time":58.607496571,"data":"{'kind': 'RNN', 'step': 2000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 96, 'losses': 4, 'draws': 0, 'ticks': 177.54, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 120.9, 'reward': 13.126}\n"}
+,{"stream_name":"stdout","time":59.543960334,"data":"{'kind': 'RNN', 'step': 4000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.55, 'reward': 11.586}\n"}
+,{"stream_name":"stdout","time":60.61018568,"data":"{'kind': 'RNN', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 95, 'losses': 5, 'draws': 0, 'ticks': 175.31, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.98, 'reward': 12.951}\n"}
+,{"stream_name":"stdout","time":60.873449933,"data":"{'kind': 'RNN', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 1, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 30.92, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 179.82, 'reward': -5.399}\n"}
+,{"stream_name":"stdout","time":62.390422376,"data":"LSTM 500000 0.0003163969668094069\n"}
+,{"stream_name":"stdout","time":63.874366145,"data":"LSTM 1000000 0.00015554972924292088\n"}
+,{"stream_name":"stdout","time":65.36128486,"data":"LSTM 1500000 9.421341383131221e-05\n"}
+,{"stream_name":"stdout","time":66.866048253,"data":"LSTM 2000000 6.0112710343673825e-05\n"}
+,{"stream_name":"stdout","time":68.388715326,"data":"LSTM 2500000 7.218666723929346e-05\n"}
+,{"stream_name":"stdout","time":69.922330451,"data":"LSTM 3000000 3.1473959097638726e-05\n"}
+,{"stream_name":"stdout","time":71.454621366,"data":"LSTM 3500000 2.4723520255065523e-05\n"}
+,{"stream_name":"stdout","time":72.964441473,"data":"LSTM 4000000 2.5494651708868332e-05\n"}
+,{"stream_name":"stdout","time":73.702431475,"data":"{'kind': 'LSTM', 'step': 0, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 46.56, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 156.22, 'reward': -5.117}\n"}
+,{"stream_name":"stdout","time":73.969549641,"data":"{'kind': 'LSTM', 'step': 0, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 32.49, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 176.8, 'reward': -5.347}\n"}
+,{"stream_name":"stdout","time":75.055917984,"data":"{'kind': 'LSTM', 'step': 2000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.97, 'reward': 11.593}\n"}
+,{"stream_name":"stdout","time":76.241320794,"data":"{'kind': 'LSTM', 'step': 2000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 93, 'losses': 7, 'draws': 0, 'ticks': 174.69, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 118.6, 'reward': 12.677}\n"}
+,{"stream_name":"stdout","time":77.216507774,"data":"{'kind': 'LSTM', 'step': 4000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.45, 'reward': 11.598}\n"}
+,{"stream_name":"stdout","time":78.301196262,"data":"{'kind': 'LSTM', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 97, 'losses': 3, 'draws': 0, 'ticks': 177.48, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 118.65, 'reward': 13.272}\n"}
+,{"stream_name":"stdout","time":78.598215714,"data":"{'kind': 'LSTM', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 1, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 34.97, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 173.74, 'reward': -5.228}\n"}
+,{"stream_name":"stdout","time":81.135350512,"data":"Transformer 500000 9.583494102116674e-05\n"}
+,{"stream_name":"stdout","time":83.334283298,"data":"Transformer 1000000 3.788925823755562e-05\n"}
+,{"stream_name":"stdout","time":85.511842573,"data":"Transformer 1500000 7.193893543444574e-05\n"}
+,{"stream_name":"stdout","time":87.74573293,"data":"Transformer 2000000 1.57799349835841e-05\n"}
+,{"stream_name":"stdout","time":89.969211927,"data":"Transformer 2500000 4.96354914503172e-06\n"}
+,{"stream_name":"stdout","time":92.226430407,"data":"Transformer 3000000 3.2315438147634268e-06\n"}
+,{"stream_name":"stdout","time":94.451173323,"data":"Transformer 3500000 2.941908178399899e-06\n"}
+,{"stream_name":"stdout","time":96.660647686,"data":"Transformer 4000000 2.466399109835038e-06\n"}
+,{"stream_name":"stdout","time":97.128483418,"data":"{'kind': 'Transformer', 'step': 0, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 44.37, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 158.25, 'reward': -5.184}\n"}
+,{"stream_name":"stdout","time":97.370678183,"data":"{'kind': 'Transformer', 'step': 0, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 30.91, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 179.54, 'reward': -5.397}\n"}
+,{"stream_name":"stdout","time":98.407516133,"data":"{'kind': 'Transformer', 'step': 2000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.18, 'reward': 11.593}\n"}
+,{"stream_name":"stdout","time":99.559793247,"data":"{'kind': 'Transformer', 'step': 2000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 95, 'losses': 5, 'draws': 0, 'ticks': 176.08, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.29, 'reward': 12.986}\n"}
+,{"stream_name":"stdout","time":100.581452338,"data":"{'kind': 'Transformer', 'step': 4000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 100, 'losses': 0, 'draws': 0, 'ticks': 180.0, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 119.55, 'reward': 11.625}\n"}
+,{"stream_name":"stdout","time":101.766273976,"data":"{'kind': 'Transformer', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 95, 'losses': 5, 'draws': 0, 'ticks': 175.78, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 120.16, 'reward': 12.952}\n"}
+,{"stream_name":"stdout","time":102.012069557,"data":"{'kind': 'Transformer', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 1, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 31.03, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 179.42, 'reward': -5.394}\n"}
+,{"stream_name":"stdout","time":103.183193821,"data":"MLP 500000 0.18051287531852722\n"}
+,{"stream_name":"stdout","time":104.322602093,"data":"MLP 1000000 0.17819978296756744\n"}
+,{"stream_name":"stdout","time":105.476194297,"data":"MLP 1500000 0.17448227107524872\n"}
+,{"stream_name":"stdout","time":106.607913843,"data":"MLP 2000000 0.17235618829727173\n"}
+,{"stream_name":"stdout","time":107.718351024,"data":"MLP 2500000 0.180632546544075\n"}
+,{"stream_name":"stdout","time":108.880550666,"data":"MLP 3000000 0.17959707975387573\n"}
+,{"stream_name":"stdout","time":110.043200038,"data":"MLP 3500000 0.1825835108757019\n"}
+,{"stream_name":"stdout","time":111.202103266,"data":"MLP 4000000 0.18300488591194153\n"}
+,{"stream_name":"stdout","time":111.526885984,"data":"{'kind': 'MLP', 'step': 0, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 43.61, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 159.55, 'reward': -5.204}\n"}
+,{"stream_name":"stdout","time":111.712637094,"data":"{'kind': 'MLP', 'step': 0, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 0, 'losses': 100, 'draws': 0, 'ticks': 31.04, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 179.53, 'reward': -5.395}\n"}
+,{"stream_name":"stdout","time":112.391180474,"data":"{'kind': 'MLP', 'step': 2000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 42, 'losses': 58, 'draws': 0, 'ticks': 145.15, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 152.09, 'reward': 3.167}\n"}
+,{"stream_name":"stdout","time":113.084845552,"data":"{'kind': 'MLP', 'step': 2000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 20, 'losses': 80, 'draws': 0, 'ticks': 111.41, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 175.1, 'reward': 0.477}\n"}
+,{"stream_name":"stdout","time":113.756890055,"data":"{'kind': 'MLP', 'step': 4000000, 'battle': 0, 'hard': 0, 'reset': 0, 'n': 100, 'wins': 43, 'losses': 57, 'draws': 0, 'ticks': 145.76, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 149.14, 'reward': 3.337}\n"}
+,{"stream_name":"stdout","time":114.442199512,"data":"{'kind': 'MLP', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 0, 'n': 100, 'wins': 21, 'losses': 79, 'draws': 0, 'ticks': 114.87, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 171.49, 'reward': 0.838}\n"}
+,{"stream_name":"stdout","time":115.120507866,"data":"{'kind': 'MLP', 'step': 4000000, 'battle': 0, 'hard': 1, 'reset': 1, 'n': 100, 'wins': 21, 'losses': 79, 'draws': 0, 'ticks': 114.87, 'shots': 0, 'hits': 0, 'direct_wins': 0, 'close_wins': 0, 'closest': 171.49, 'reward': 0.838}\n"}
+,{"stream_name":"stderr","time":123.712084883,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":123.712112111,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":123.900007583,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":123.900032855,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":124.71173939,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":124.800785181,"data":"[NbConvertApp] Writing 396055 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":127.332924239,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":128.141271908,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":128.141317453,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":128.141613106,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":128.141873064,"data":"[NbConvertApp] Writing 729825 bytes to __results__.html\n"}
+]

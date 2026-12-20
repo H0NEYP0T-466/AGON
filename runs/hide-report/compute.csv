@@ -1,0 +1,5 @@
+kind,parameters,seconds,episodes,ms_per_decision,first_80_long
+RNN,22808,92.75,77794,0.496,4000000
+LSTM,19128,90.69,86742,0.551,4000000
+Transformer,17800,128.41,108261,0.662,2500000
+MLP,22808,75.93,65022,0.312,4000000
