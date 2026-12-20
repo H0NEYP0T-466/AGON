@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 408" width="1440" height="408" role="img" aria-labelledby="title desc">
+  <title id="title">AGON · Memory in deep reinforcement learning</title>
+  <desc id="desc">Three racing cars in RNN blue, LSTM orange and Transformer violet take different lines through a bend.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#0b0e14"/><stop offset=".65" stop-color="#121c27"/><stop offset="1" stop-color="#080d14"/>
+    </linearGradient>
+    <linearGradient id="road" x2="1" y2="0">
+      <stop stop-color="#111826"/><stop offset=".66" stop-color="#263446"/><stop offset="1" stop-color="#151d2a"/>
+    </linearGradient>
+    <linearGradient id="veil">
+      <stop stop-color="#0b0e14"/><stop offset=".37" stop-color="#0b0e14" stop-opacity=".98"/><stop offset=".63" stop-color="#0b0e14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce5ef"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-15)">
+      <path d="M0 40V0H40" fill="none" stroke="#a0c5df" opacity=".19"/>
+      <circle r="2" fill="#a0c5df" opacity=".36"/>
+    </pattern>
+    <pattern id="flag" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0h14v14H0zm14 14h14v14H14z" fill="#fff"/>
+    </pattern>
+    <path id="curve" d="M535 552C705 200 1030 420 1140 153Q1220 -40 1512 -90"/>
+    <g id="car">
+      <path fill="#050910" opacity=".7" transform="translate(-3 4)" d="M-64-28h33l22 6h30l6-6h34v56H27l-6-6H-9l-22 6h-33Z"/>
+      <path stroke="#020712" stroke-width="6" d="M-38-18v36M34-20v40M24-21L9 0l15 21"/>
+      <path fill="#07090e" stroke="#485064" d="M-51-27h25v14h-25zM-51 13h25v14h-25zM22-27h24v13H22zm0 40h24v13H22z"/>
+      <path fill="currentColor" d="M-63-26h10v52h-10zM51-27h9v54h-9l-4-20h5V-7h-5zM-53-6l30-6 10-7h17l11 10 42 5v8L15 9 4 19h-17l-10-7-30-6Z"/>
+      <path fill="#121724" d="M-58-23h3v46h-3zM53-24h3v15h-3zM53 9h3v15h-3zM-24-10L4-17l7 6-19 4zm0 20L4 17l7-6-19-4zM-16 0L3-6h10l6 6-6 6H3Z"/>
+      <path fill="#f8fcff" d="M-50-2h24l7 2-7 2h-24zM21-2h27v4H21zm-36-14L0-19v3l-16 4zm0 32L0 19v-3l-16-4zM10-5l6 5-6 5 2-5Z"/>
+      <circle cx="5" r="3.7" fill="currentColor"/>
+      <path stroke="#ff5151" stroke-width="3" d="M-64-4v8"/>
+    </g>
+    <g id="lines" fill="none">
+      <path d="M555 431C723 254 917 293 1017 203" stroke="#5fd8ff"/>
+      <path d="M561 560C749 238 1024 437 1140 153" stroke="#bf9bff"/>
+      <path d="M630 516C763 308 992 430 1118 299" stroke="#ff9264"/>
+    </g>
+    <path id="tick" d="M-9 0H9M0-9V9"/>
+  </defs>
+  <rect width="1440" height="408" fill="url(#sky)"/>
+  <rect width="1440" height="408" fill="url(#grid)"/>
+  <g fill="none">
+    <use xlink:href="#curve" stroke="#88c4e0" stroke-width="398" opacity=".12"/>
+    <use xlink:href="#curve" stroke="#111b24" stroke-width="395"/>
+    <use xlink:href="#curve" stroke="#304355" stroke-width="316" stroke-dasharray="2 10"/>
+    <use xlink:href="#curve" stroke="#111b24" stroke-width="280"/>
+    <use xlink:href="#curve" stroke="#708092" stroke-width="258"/>
+    <use xlink:href="#curve" stroke="#101923" stroke-width="258" stroke-dasharray="17 17"/>
+    <use xlink:href="#curve" stroke="#0c121c" stroke-width="230"/>
+    <use xlink:href="#curve" stroke="#bcc9d6" stroke-width="220"/>
+    <use xlink:href="#curve" stroke="url(#road)" stroke-width="216"/>
+    <use xlink:href="#curve" stroke="#b2cfef" stroke-width="2" stroke-dasharray="22 22" opacity=".23"/>
+  </g>
+  <path d="M0 0h224v56H0z" transform="translate(1147 -40) rotate(34)" fill="url(#flag)" opacity=".35"/>
+  <use xlink:href="#lines" stroke-width="36" opacity=".06"/>
+  <use xlink:href="#lines" stroke-width="21" opacity=".13"/>
+  <use xlink:href="#lines" stroke-width="10" opacity=".34"/>
+  <use xlink:href="#lines" stroke-width="4"/>
+  <use xlink:href="#car" transform="translate(1017 203) rotate(-39)" color="#5fd8ff"/>
+  <use xlink:href="#car" transform="translate(1118 299) rotate(-43)" color="#ff9264"/>
+  <use xlink:href="#car" transform="translate(1140 153) rotate(-67)" color="#bf9bff"/>
+  <g stroke="#b7daec" stroke-width="2" opacity=".6">
+    <use xlink:href="#tick" x="797" y="77"/><use xlink:href="#tick" x="1362" y="337"/>
+  </g>
+  <rect width="1440" height="408" fill="url(#veil)"/>
+  <g transform="translate(116 111) skewX(-13)" fill="url(#white)" fill-rule="evenodd">
+    <path fill="#ccfa57" d="M-8 160 55 0h61l62 160H79l14-37h25L85 39 39 160Z"/>
+    <path d="M186 29 215 0H337v38H235l-5 5v74l5 5h57V97h-34V66h79v94H212l-26-26Z"/>
+    <path d="M357 30 387 0H491l27 27v103l-30 30H384l-27-27zm45 12v75l6 6h59l6-6V43l-6-6H408Z"/>
+    <path d="M539 160V0h46l73 91V0h43v160h-44l-75-93v93Z"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="bold">
+    <text x="94" y="74" fill="#bdc9da" font-size="21" letter-spacing="4">DEEP REINFORCEMENT LEARNING</text>
+    <g transform="translate(81 344)" font-size="25" letter-spacing="2">
+      <path d="M0 0l6-22h14L14 0Z" fill="#5fd8ff"/><text x="33" fill="#edf4fb">RNN</text>
+      <path d="M150 0l6-22h14l-6 22Z" fill="#ff9264"/><text x="183" fill="#edf4fb">LSTM</text>
+      <path d="M322 0l6-22h14l-6 22Z" fill="#bf9bff"/><text x="355" fill="#edf4fb">TRANSFORMER</text>
+    </g>
+  </g>
+</svg>
