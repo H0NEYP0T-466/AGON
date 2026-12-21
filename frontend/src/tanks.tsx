@@ -1,3 +1,4 @@
+import { apiFetch, hosted, fileUrl } from "./pages";
 import { useSetup, type Checkpoint } from "./setup";
 import { MoveSummary, NextMove, type Move } from "./NextMove";
 import { Fragment, useEffect, useRef, useState } from "react";
@@ -119,7 +120,7 @@ async function request<T>(
   signal: AbortSignal,
   body?: Config,
 ): Promise<T> {
-  const res = await fetch("/api/tank/" + path, {
+  const res = await apiFetch("/api/tank/" + path, {
     signal,
     ...(body
       ? {
@@ -205,6 +206,7 @@ export function TankApp() {
           <GameBrand tank />
           <nav>
             {tabs.map((tab, i) => {
+              if (hosted && tab === "Play") return null;
               const Icon = icons[i];
               return (
                 <button
@@ -223,6 +225,7 @@ export function TankApp() {
               <span />
               <select
                 aria-label="Training run"
+                disabled={hosted}
                 value={source}
                 onChange={(e) => choose(e.target.value)}
               >
@@ -368,7 +371,7 @@ function Lab({
           {page !== "Research" && controls}
         </form>
       </div>
-      {!battle && page !== "Research" && (
+      {!hosted && !battle && page !== "Research" && (
         <div className="survival-controls">
           <label>
             Round time
@@ -985,7 +988,11 @@ function Research({
       (r.step === step || r.step === -1),
   );
   const url = (item: string) =>
-    "/api/tank/download/" + item + "?source=" + run.source;
+    fileUrl(
+      run.source,
+      item,
+      "/api/tank/download/" + item + "?source=" + run.source,
+    );
   return (
     <section className="research">
       <div className="line">
@@ -1188,7 +1195,11 @@ function Research({
         ).map((item) => (
           <a key={item} href={url(item)}>
             <Download />
-            {item.endsWith("archive") ? "Training ZIP" : item}
+            {item.endsWith("archive")
+              ? hosted
+                ? "Training files"
+                : "Training ZIP"
+              : item}
           </a>
         ))}
       </div>

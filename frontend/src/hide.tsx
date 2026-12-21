@@ -1,3 +1,4 @@
+import { apiFetch, hosted, fileUrl } from "./pages";
 import { useSetup, type Checkpoint } from "./setup";
 import { NextMove } from "./NextMove";
 import { Fragment, useState, useEffect, useRef } from "react";
@@ -119,7 +120,7 @@ async function get<T>(
   signal: AbortSignal,
   body?: Config,
 ): Promise<T> {
-  const r = await fetch("/api/hide/" + path, {
+  const r = await apiFetch("/api/hide/" + path, {
     signal,
     ...(body
       ? {
@@ -143,18 +144,25 @@ export default function HideApp() {
         <div>
           <GameBrand hide />
           <nav>
-            {["Arena", "Play", "Research"].map((n, i) => (
-              <button aria-pressed={page === n} key={n} onClick={() => open(n)}>
-                {[<Grid2X2 />, <Gamepad2 />, <ChartNoAxesCombined />][i]}
-                {n}
-              </button>
-            ))}
+            {["Arena", "Play", "Research"].map((n, i) =>
+              hosted && n === "Play" ? null : (
+                <button
+                  aria-pressed={page === n}
+                  key={n}
+                  onClick={() => open(n)}
+                >
+                  {[<Grid2X2 />, <Gamepad2 />, <ChartNoAxesCombined />][i]}
+                  {n}
+                </button>
+              ),
+            )}
           </nav>
           {run && (
             <div className="run">
               <span />
               <select
                 aria-label="Training run"
+                disabled={hosted}
                 value={source}
                 onChange={(e) => choose(e.target.value)}
               >
@@ -515,6 +523,7 @@ function Arena({
                     Checkpoint
                     <select
                       aria-label="Middle checkpoint"
+                      disabled={hosted}
                       value={checkpoint.value}
                       onChange={(e) => checkpoint.select(+e.target.value)}
                     >
@@ -695,7 +704,11 @@ function Research({ run, delay }: { run: Run; delay: number }) {
     (r) => r.delay === delay && (r.step === step || r.step === -1),
   );
   const url = (name: string) =>
-    "/api/hide/download/" + name + "?source=" + run.source;
+    fileUrl(
+      run.source,
+      name,
+      "/api/hide/download/" + name + "?source=" + run.source,
+    );
   const hiding = run.role === "hider";
   const wins = (r: Score) => (hiding ? r.n - r.captures : r.captures);
   const pct = (r: Score) => Math.round((wins(r) * 1000) / r.n) / 10 + "%";
@@ -936,7 +949,9 @@ function Research({ run, delay }: { run: Run; delay: number }) {
           <a key={x} href={url(x)}>
             <Download />
             {x === "archive"
-              ? "Training ZIP"
+              ? hosted
+                ? "Training files"
+                : "Training ZIP"
               : x === "pdf"
                 ? "Learning curves PDF"
                 : x + " CSV"}

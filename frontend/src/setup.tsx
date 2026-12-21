@@ -1,3 +1,4 @@
+import { apiFetch, hosted } from "./pages";
 import { useState, useEffect, type FormEvent } from "react";
 import { Play, Shuffle } from "lucide-react";
 
@@ -26,7 +27,7 @@ export function useSetup<R extends RunInfo, T extends Fields>(
     const controller = new AbortController();
     async function metadata() {
       try {
-        const res = await fetch(
+        const res = await apiFetch(
           path + "?source=" + encodeURIComponent(source),
           { signal: controller.signal },
         );
@@ -86,31 +87,45 @@ export function useSetup<R extends RunInfo, T extends Fields>(
     );
   const controls = (
     <>
-      <label>
-        Seed
-        <input
-          type="number"
-          min={0}
-          max={524286}
-          required
+      {hosted ? (
+        <select
+          aria-label="Scenario seed"
           value={draft.seed}
           onChange={(e) => {
             const seed = e.target.value;
             setDraft((prev) => ({ ...prev, seed }));
           }}
-        />
-        <button
-          type="button"
-          aria-label="Shuffle seed"
-          title="Pick a random seed"
-          onClick={() => {
-            const seed = String(Math.floor(Math.random() * 524287));
-            setDraft((prev) => ({ ...prev, seed }));
-          }}
         >
-          <Shuffle />
-        </button>
-      </label>
+          <option value="466">Seed 466</option>
+          <option value="410048">Seed 410048</option>
+        </select>
+      ) : (
+        <label>
+          Seed
+          <input
+            type="number"
+            min={0}
+            max={524286}
+            required
+            value={draft.seed}
+            onChange={(e) => {
+              const seed = e.target.value;
+              setDraft((prev) => ({ ...prev, seed }));
+            }}
+          />
+          <button
+            type="button"
+            aria-label="Shuffle seed"
+            title="Pick a random seed"
+            onClick={() => {
+              const seed = String(Math.floor(Math.random() * 524287));
+              setDraft((prev) => ({ ...prev, seed }));
+            }}
+          >
+            <Shuffle />
+          </button>
+        </label>
+      )}
       <button type="submit" disabled={loading} className="run-game">
         <Play fill="currentColor" />
         Run

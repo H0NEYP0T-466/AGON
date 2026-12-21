@@ -125,3 +125,8 @@ vault-record:
 .PHONY: settings-browser
 settings-browser:
 	AGON_URL=http://127.0.0.1:$(PORT) $(PY) scripts/settings_browser.py
+
+.PHONY: pages
+pages:
+	cd frontend && npm run build -- --mode pages --base ./ --outDir dist-pages
+	$(PY) -m scripts.pages

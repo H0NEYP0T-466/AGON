@@ -1,3 +1,4 @@
+import { apiFetch, hosted, fileUrl } from "./pages";
 import { useSetup, type Checkpoint } from "./setup";
 import { Fragment, useState, useEffect, useMemo } from "react";
 import {
@@ -90,7 +91,7 @@ async function api<T>(
   body?: unknown,
   signal?: AbortSignal,
 ): Promise<T> {
-  const r = await fetch("/api/vault/" + path, {
+  const r = await apiFetch("/api/vault/" + path, {
     signal,
     ...(body
       ? {
@@ -741,7 +742,11 @@ function Research({ config, run }: { config: Config; run: Run }) {
       r.mode === config.mode,
   );
   const url = (name: string) =>
-    "/api/vault/download/" + name + "?source=" + run.source;
+    fileUrl(
+      run.source,
+      name,
+      "/api/vault/download/" + name + "?source=" + run.source,
+    );
   const [plot, set] = useState("learning");
   return (
     <section className="research">
@@ -841,10 +846,16 @@ function Research({ config, run }: { config: Config; run: Run }) {
       <div className="downloads">
         {["summary", "episodes", "compute", "validation", plot, "archive"].map(
           (name) => (
-            <a key={name} href={url(name)} download>
+            <a
+              key={name}
+              href={url(name)}
+              download={!(hosted && name === "archive")}
+            >
               <Download />
               {name === "archive"
-                ? "Full ZIP"
+                ? hosted
+                  ? "Training files"
+                  : "Full ZIP"
                 : name + (name === plot ? ".png" : ".csv")}
             </a>
           ),
@@ -953,6 +964,7 @@ export default function VaultApp() {
               <span />
               <select
                 aria-label="Training run"
+                disabled={hosted}
                 value={source}
                 onChange={(e) => choose(e.target.value)}
               >

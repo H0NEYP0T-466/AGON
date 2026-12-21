@@ -1,3 +1,4 @@
+import { apiFetch, hosted, fileUrl, repository } from "./pages";
 import { useSetup } from "./setup";
 import { MoveSummary, NextMove } from "./NextMove";
 import { Fragment, lazy, Suspense, useEffect, useRef, useState } from "react";
@@ -47,7 +48,7 @@ const stage = ["Initial", "Halfway", "Final"];
 const percent = (n: number) =>
   Math.round(100 * Math.max(0, Math.min(1, n))) + "%";
 async function get(url: string, body?: object) {
-  const res = await fetch(
+  const res = await apiFetch(
     "/api/" + url,
     body
       ? {
@@ -147,6 +148,7 @@ function Arena({
         {combined ? "Middle" : "Compare"}
         <select
           aria-label="Middle checkpoint"
+          disabled={hosted}
           value={middle}
           onChange={(e) => {
             const [value, source] = e.target.value.split("/");
@@ -686,12 +688,14 @@ function Research({ run }: { run: Run }) {
           (f, i) => (
             <a
               key={f}
-              href={
+              href={fileUrl(
+                run.source,
+                f,
                 "/api/download/" +
-                f +
-                "?source=" +
-                encodeURIComponent(run.source)
-              }
+                  f +
+                  "?source=" +
+                  encodeURIComponent(run.source),
+              )}
             >
               <Download />
               {
@@ -700,7 +704,7 @@ function Research({ run }: { run: Run }) {
                   "Episodes CSV",
                   "Benchmark PNG",
                   "Paths PNG",
-                  "Full ZIP",
+                  hosted ? "Training files" : "Full ZIP",
                 ][i]
               }
             </a>
@@ -763,24 +767,27 @@ function App() {
         <div>
           <GameBrand />
           <nav>
-            {["Arena", "Drive", "Research"].map((name, i) => (
-              <button
-                key={name}
-                aria-pressed={page === name}
-                onClick={() => open(name)}
-              >
-                {[<Grid2X2 />, <Gamepad2 />, <ChartNoAxesCombined />][i]}
-                {name}
-              </button>
-            ))}
+            {["Arena", "Drive", "Research"].map((name, i) =>
+              hosted && name === "Drive" ? null : (
+                <button
+                  key={name}
+                  aria-pressed={page === name}
+                  onClick={() => open(name)}
+                >
+                  {[<Grid2X2 />, <Gamepad2 />, <ChartNoAxesCombined />][i]}
+                  {name}
+                </button>
+              ),
+            )}
           </nav>
           <div className="run">
             {run && (
               <>
                 <span />
                 <select
-                  title="Select a saved model set. All races run locally."
+                  title="Training run"
                   aria-label="Training run"
+                  disabled={hosted}
                   value={source}
                   onChange={(e) =>
                     choose(
@@ -850,10 +857,11 @@ function App() {
               </select>
               <select
                 aria-label="Laps"
+                disabled={hosted}
                 value={draft.laps}
                 onChange={(e) => edit({ laps: +e.target.value })}
               >
-                {Array.from({ length: 10 }, (_, i) => (
+                {Array.from({ length: hosted ? 1 : 10 }, (_, i) => (
                   <option key={i + 1} value={i + 1}>
                     {i + 1} {i === 0 ? "lap" : "laps"}
                   </option>
@@ -923,17 +931,27 @@ function Games() {
     document.title = "AGON • " + title;
   }, [title]);
   return (
-    <Suspense fallback={<div className="message">Loading {title}…</div>}>
-      {game === "#vault" ? (
-        <VaultApp />
-      ) : game === "#hide" ? (
-        <HideApp />
-      ) : game === "#tank" ? (
-        <TankApp />
-      ) : (
-        <App />
+    <>
+      {hosted && (
+        <div className="pages-info">
+          <span>Recorded model runs · Two scenario seeds</span>
+          <a href={repository + "#run-locally"}>
+            Run locally for live controls and custom seeds ↗
+          </a>
+        </div>
       )}
-    </Suspense>
+      <Suspense fallback={<div className="message">Loading {title}…</div>}>
+        {game === "#vault" ? (
+          <VaultApp />
+        ) : game === "#hide" ? (
+          <HideApp />
+        ) : game === "#tank" ? (
+          <TankApp />
+        ) : (
+          <App />
+        )}
+      </Suspense>
+    </>
   );
 }
 createRoot(document.getElementById("root")!).render(<Games />);
